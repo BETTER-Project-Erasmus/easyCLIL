@@ -37,17 +37,10 @@
   <h2 class="form-title">Step by step</h2>
 
   <div class="form-section">
-    <label>Presentation text</label>
-    <section class="presentation">
-      The teacher teachs at the same time contains in foreign language and in the school subject.
-    </section>
-  </div>
-
-  <div class="form-section">
     <label>A project to motivate the students</label>
 	<section class="presentation-fields">
 
-    <label>What is the title of the lesson *</label>
+    <label>Title of the lesson *</label>
     <textarea id="title-input" rows="1" required data-ai-label="Title of the lesson"></textarea>
 
     <label>Final project, final task *</label>
@@ -55,6 +48,15 @@
 
     <label>Aim of the lesson *</label>
     <textarea id="aim-input" rows="3" required data-ai-label="Aim of the lesson"></textarea>
+
+    <label>Necessary prior knowledge</label>
+    <textarea id="prior-knowledge" data-ai-label="Necessary prior knowledge"></textarea>
+
+    <label>New content for the subject *</label>
+    <textarea id="new-content-subject" required data-ai-label="New content for the subject"></textarea>
+
+    <label>New content for the language *</label>
+    <textarea id="new-content-language" required data-ai-label="New content for the language"></textarea>
 
 	<label for="number-select">Number of sessions *</label>
     <select id="number-select" name="number" required onchange="handleSessionCountChange(this)">
@@ -76,12 +78,6 @@
     <details class="step-block" id="lesson-1" style="display:none;">
       <summary>Lesson 1</summary>
       <div class="step-content">
-        <label>Preknowledge of the subject *</label>
-        <textarea id="preknowledge-subject-1" required data-ai-label="Preknowledge of the subject (Lesson 1)"></textarea>
-
-        <label>Preknowledge of the language *</label>
-        <textarea id="preknowledge-language-1" required data-ai-label="Preknowledge of the language (Lesson 1)"></textarea>
-
         <label>New content for the subject *</label>
         <textarea id="new-content-subject-1" required data-ai-label="New content for the subject (Lesson 1)"></textarea>
 

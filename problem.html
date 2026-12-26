@@ -37,13 +37,6 @@
   <h2 class="form-title">Solve a problem</h2>
 
   <div class="form-section">
-    <label>Presentation text</label>
-    <section class="presentation">
-      At the start of the lesson, the teacher presents a problem to the pupils, who must solve it. At the end of the lesson, the pupils must explain their solution whilst the teacher helps them to improve their language skills.
-    </section>
-  </div>
-
-  <div class="form-section">
     <label>Presentation</label>
 	<section class="presentation-fields">
 
@@ -77,23 +70,26 @@
         <textarea id="step1-activity-name" rows="1" required data-ai-label="Name of the activity (Step 1)"></textarea>
 
         <div class="activity-block">
-          <label>Activity of the teacher</label>
+          <label>Action of the teacher</label>
           <div class="checkbox-group">
-            <label><input type="checkbox" name="teacher-activity-1" value="explain_full_exercise_foreign_language"> Explain the full exercise in foreign language</label>
-            <label><input type="checkbox" name="teacher-activity-1" value="make_an_example"> Make an example</label>
-            <label><input type="checkbox" name="teacher-activity-1" value="show_video_or_picture"> Show a video or a picture</label>
+            <label><input type="checkbox" name="teacher-action-1" value="explain_full_exercise_foreign_language"> Explain the full exercise in foreign language</label>
+            <label><input type="checkbox" name="teacher-action-1" value="make_an_example"> Make an example</label>
+            <label><input type="checkbox" name="teacher-action-1" value="show_video_or_picture"> Show a video or a picture</label>
           </div>
         </div>
 
         <div class="activity-block">
-          <label>Activity of the students</label>
+          <label>Action of the students</label>
           <div class="checkbox-group">
-            <label><input type="checkbox" name="student-activity-1" value="listen_only"> Listen only</label>
-            <label><input type="checkbox" name="student-activity-1" value="try_briefly"> Try briefly</label>
-            <label><input type="checkbox" name="student-activity-1" value="answer_the_question"> Answer the question</label>
-            <label><input type="checkbox" name="student-activity-1" value="memorise_new_content"> Memorise new content</label>
+            <label><input type="checkbox" name="student-action-1" value="listen_only"> Listen only</label>
+            <label><input type="checkbox" name="student-action-1" value="try_briefly"> Try briefly</label>
+            <label><input type="checkbox" name="student-action-1" value="answer_the_question"> Answer the question</label>
+            <label><input type="checkbox" name="student-action-1" value="memorise_new_content"> Memorise new content</label>
           </div>
         </div>
+
+        <label>Help and tools for inclusion</label>
+        <textarea id="step1-inclusion-help" rows="3" data-ai-label="Help and tools for inclusion (Step 1)"></textarea>
       </div>
     </details>
 
@@ -104,25 +100,28 @@
         <textarea id="step2-activity-goal" rows="2" required data-ai-label="Goal of the activity (Step 2)" placeholder="Describe what the students have to do (an experiment to carry out, a table to complete, a drawing to do, a text to write, …) to solve the problem."></textarea>
 
         <div class="activity-block">
-          <label>Activity of the teacher</label>
+          <label>Action of the teacher</label>
           <div class="checkbox-group">
-            <label><input type="checkbox" name="teacher-activity-2" value="explain_full_exercise_foreign_language"> Explain the full exercise in foreign language</label>
-            <label><input type="checkbox" name="teacher-activity-2" value="make_an_example"> Make an example</label>
-            <label><input type="checkbox" name="teacher-activity-2" value="show_video_or_picture"> Show a video or a picture</label>
+            <label><input type="checkbox" name="teacher-action-2" value="observing"> Observing</label>
+            <label><input type="checkbox" name="teacher-action-2" value="monitoring"> Monitoring</label>
+            <label><input type="checkbox" name="teacher-action-2" value="advising"> Advising</label>
+            <label><input type="checkbox" name="teacher-action-2" value="supporting"> Supporting</label>
+            <label><input type="checkbox" name="teacher-action-2" value="repeating_instruction"> Repeating instruction</label>
           </div>
         </div>
 
         <div class="activity-block">
-          <label>Activity of the students</label>
+          <label>Action of the students</label>
           <div class="checkbox-group">
-            <label><input type="checkbox" name="student-activity-2" value="listen_only"> Listen only</label>
-            <label><input type="checkbox" name="student-activity-2" value="try_briefly"> Try briefly</label>
-            <label><input type="checkbox" name="student-activity-2" value="answer_the_question"> Answer the question</label>
-            <label><input type="checkbox" name="student-activity-2" value="memorise_new_content"> Memorise new content</label>
+            <label><input type="checkbox" name="student-action-2" value="reading_instructions"> Reading instructions</label>
+            <label><input type="checkbox" name="student-action-2" value="talking_about_the_problem"> Talking about the problem</label>
+            <label><input type="checkbox" name="student-action-2" value="compare_ideas"> Compare ideas</label>
+            <label><input type="checkbox" name="student-action-2" value="trying_experimenting_measuring"> Trying/experimenting/measuring</label>
+            <label><input type="checkbox" name="student-action-2" value="giving_roles"> Giving roles</label>
           </div>
         </div>
 
-        <label for="strategies-2">Select the main strategy</label>
+        <label for="strategies-2">Class organisation</label>
         <select id="strategies-2" name="strategies-2">
             <option value="">-- strategies --</option>
             <option value="team_work">team work</option>

@@ -37,13 +37,6 @@
   <h2 class="form-title">Linguistic approach</h2>
 
   <div class="form-section">
-    <label>Presentation text</label>
-    <section class="presentation">
-      Before the CLIL session, the teacher teachs the linguistic elements that will be used later. During all the CLIL session, pupils have to use these elements
-    </section>
-  </div>
-
-  <div class="form-section">
     <label>Presentation</label>
 	<section class="presentation-fields">
 
@@ -74,7 +67,7 @@
     <label>Plan</label>
 
     <details class="step-block">
-      <summary>Step 1 - Starter</summary>
+      <summary>Step 1 - Involve the students</summary>
       <div class="step-content">
         <label>First activity</label>
         <textarea id="first-activity-starter" rows="2"></textarea>
@@ -92,23 +85,26 @@
     </details>
 
     <details class="step-block">
-      <summary>Step 2 - Introduce the new elements</summary>
+      <summary>Step 2 - Introducing new linguistic elements</summary>
       <div class="step-content">
-        <label>Warm up</label>
-        <textarea id="step2-warm-up" data-ai-label="Warm up (Step 2)"></textarea>
+        <label>Review of previous knowledge</label>
+        <textarea id="step2-review-previous" data-ai-label="Review of previous knowledge (Step 2)"></textarea>
 
         <label>Activities and games to discover and memorize the new elements</label>
         <textarea id="step2-understand-repeat" data-ai-label="Activities and games to discover and memorize the new elements (Step 2)"></textarea>
 
         <label>Situation to communicate with the new elements</label>
         <textarea id="step2-communicate" data-ai-label="Situation to communicate with the new elements (Step 2)"></textarea>
+
+        <label>Help and tools for inclusion</label>
+        <textarea id="step2-inclusion-help" rows="3" data-ai-label="Help and tools for inclusion (Step 2)"></textarea>
       </div>
     </details>
 
     <details class="step-block">
       <summary>Step 3 - Learn new content</summary>
       <div class="step-content">
-        <p class="presentation">While discovering, learning and applying new linguistic elements during language classes, students work in their subject areas to acquire foundational knowledge and skills, which then refine by using the foreing language.</p>
+        <p class="presentation">Whilst discovering, learning and putting new linguistic elements into practice during language lessons, pupils work in their mother tongue to acquire knowledge and skills in the subject area, which they will then build on using the foreign language.</p>
       </div>
     </details>
 
@@ -121,26 +117,25 @@
         <label>Title of the CLIL activity *</label>
         <input type="text" id="CLIL-input" name="activity" placeholder="Describe the CLIL activity" required data-ai-label="Title of the CLIL activity (Step 4)">
 
+        <label>CLIL activity</label>
+        <textarea id="step4-clil-activity" rows="3" data-ai-label="CLIL activity (Step 4)" placeholder="Briefly describe the activity the pupils are taking part in."></textarea>
+
         <div class="activity-block">
-          <label>Activity of the teacher</label>
+          <label>Action of the students</label>
           <div class="checkbox-group">
-            <label><input type="checkbox" name="teacher-activity-1" value="explain_full_exercise_foreign_language"> Explain the full exercise in foreign language</label>
-            <label><input type="checkbox" name="teacher-activity-1" value="make_an_example"> Make an example</label>
-            <label><input type="checkbox" name="teacher-activity-1" value="show_video_or_picture"> Show a video or a picture</label>
+            <label><input type="checkbox" name="student-action-4" value="look_for_clues"> Look for clues</label>
+            <label><input type="checkbox" name="student-action-4" value="process_data_information"> Process data and information</label>
+            <label><input type="checkbox" name="student-action-4" value="experiment_take_measurements"> Experiment and take measurements</label>
+            <label><input type="checkbox" name="student-action-4" value="complete_a_document"> Complete a document</label>
+            <label><input type="checkbox" name="student-action-4" value="cooperate"> Cooperate</label>
+            <label><input type="checkbox" name="student-action-4" value="carry_out_tasks"> Carry out tasks</label>
           </div>
         </div>
 
-        <div class="activity-block">
-          <label>Activity of the students</label>
-          <div class="checkbox-group">
-            <label><input type="checkbox" name="student-activity-1" value="listen_only"> Listen only</label>
-            <label><input type="checkbox" name="student-activity-1" value="try_briefly"> Try briefly</label>
-            <label><input type="checkbox" name="student-activity-1" value="answer_the_question"> Answer the question</label>
-            <label><input type="checkbox" name="student-activity-1" value="memorise_new_content"> Memorise new content</label>
-          </div>
-        </div>
+        <label>Help and tools for inclusion</label>
+        <textarea id="step4-inclusion-help" rows="3" data-ai-label="Help and tools for inclusion (Step 4)"></textarea>
 
-        <label for="strategies-1">Select the main strategy</label>
+        <label for="strategies-1">Select the class organisation</label>
         <select id="strategies-1" name="strategies-1">
             <option value="">-- strategies --</option>
             <option value="team_work">team work</option>
@@ -149,6 +144,9 @@
             <option value="work_alone">work alone</option>
             <option value="other">other</option>
         </select>
+
+        <label>Expected final production</label>
+        <textarea id="step4-final-production" rows="3" data-ai-label="Expected final production (Step 4)"></textarea>
       </div>
     </details>
 
