@@ -626,3 +626,23 @@ textarea {
 .help:focus .help-text {
   visibility: visible;
 }
+
+/* REQUIRED FIELD MARKER
+   An AI logo is shown automatically in front of any label that is directly
+   followed by a [required] field. It is purely visual: validation and the
+   "Suggest with AI" button rely on the "required" attribute, never on the
+   label text or on this icon.
+   -> To use another logo, change the file name on the line below. */
+:root {
+  --required-marker-icon: url("IMG/btn-ai.svg");
+}
+
+label:has(+ [required])::before {
+  content: "";
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 6px;
+  vertical-align: -3px;
+  background: var(--required-marker-icon) center / contain no-repeat;
+}
