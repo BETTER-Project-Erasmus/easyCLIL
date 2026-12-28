@@ -575,3 +575,29 @@ textarea {
 .level-dot-off {
   background: var(--color-border);
 }
+
+.help {
+  position: relative;
+  display: inline-block;
+  cursor: help;
+}
+
+.help-text {
+  visibility: hidden;
+  position: absolute;
+  left: 0;
+  top: 100%;
+  z-index: 10;
+  width: max-content;
+  max-width: 260px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #222b45;
+  color: #fff;
+  font-size: 0.85rem;
+}
+
+.help:hover .help-text,
+.help:focus .help-text {
+  visibility: visible;
+}
