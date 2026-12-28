@@ -634,7 +634,7 @@ textarea {
    label text or on this icon.
    -> To use another logo, change the file name on the line below. */
 :root {
-  --required-marker-icon: url("IMG/btn-ai.svg");
+  --required-marker-icon: url("IMG/AI_svg.svg");
 }
 
 label:has(+ [required])::before {
