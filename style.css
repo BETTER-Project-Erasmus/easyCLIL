@@ -579,22 +579,47 @@ textarea {
 .help {
   position: relative;
   display: inline-block;
+  margin-left: 6px;
+  vertical-align: middle;
   cursor: help;
+}
+
+.help-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #4f6bed;
+  color: #fff;
+  font: italic bold 13px Georgia, serif;
+}
+
+.help:hover .help-icon,
+.help:focus .help-icon {
+  background: #222b45;
 }
 
 .help-text {
   visibility: hidden;
   position: absolute;
   left: 0;
-  top: 100%;
+  top: calc(100% + 6px);
   z-index: 10;
   width: max-content;
-  max-width: 260px;
+  max-width: 220px;
   padding: 8px 10px;
   border-radius: 6px;
   background: #222b45;
   color: #fff;
   font-size: 0.85rem;
+  font-weight: normal;
+}
+
+.help:hover .help-text,
+.help:focus .help-text {
+  visibility: visible;
 }
 
 .help:hover .help-text,
